@@ -1,0 +1,30 @@
+.rodape {
+  background: linear-gradient(180deg, #0f172a, #000000); // fundo escuro degradê
+  color: #fff;
+  padding: 40px 20px;
+  text-align: center;
+
+  .social {
+    margin-bottom: 20px;
+
+    a {
+      color: #fff;
+      margin: 0 12px;
+      font-size: 28px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        color: #ffcc00; // cor de destaque ao passar o mouse
+        transform: scale(1.2);
+      }
+    }
+  }
+
+  .copy {
+    h4 {
+      font-weight: 400;
+      font-size: 14px;
+      color: #ccc;
+      margin: 0;
+    }
+}}

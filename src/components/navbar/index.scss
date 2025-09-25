@@ -1,0 +1,66 @@
+.navbar {
+  display: flex;
+  justify-content: center; /* centraliza todo conteúdo */
+  align-items: center;
+  background: linear-gradient(180deg, #000000, #0f172a);
+  padding: 12px 40px;
+  font-family: 'Poppins', sans-serif;
+  gap: 40px; /* espaço entre blocos */
+}
+
+/* logo maior */
+.navbar img {
+  width: 260px; /* volta a ser grande */
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.navbar img:hover {
+  transform: scale(1.05);
+}
+
+/* containers dos links */
+.navbar-left,
+.navbar-right {
+  display: flex;
+  gap: 50px; /* distância entre links */
+}
+
+/* links */
+.navbar a {
+  color: #f1f5f9;
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 20px;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+/* underline animado */
+.navbar a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -4px;
+  left: 0;
+  background-color: #ffcc00;
+  transition: width 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #ffcc00;
+}
+
+.navbar a:hover::after {
+  width: 100%;
+}
+
+/* ativo */
+.navbar a.active {
+  color: #ffcc00;
+}
+
+.navbar a.active::after {
+  width: 100%;
+}

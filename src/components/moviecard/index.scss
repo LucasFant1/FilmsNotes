@@ -1,0 +1,76 @@
+.movie-card{
+  width: 100%;
+  border-radius: 8px;
+  position: relative;
+  overflow: hidden; /* mantém cantos arredondados e mantém tudo dentro do card */
+  aspect-ratio: 2 / 3; /* garante uma altura previsível; opcional, troque por height se preferir */
+  display: block;
+  box-sizing: border-box;
+
+  .movie-poster img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: opacity .5s;
+  }
+
+  .movie-infos{
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(transparent, rgba(0,0,0,0.95));
+    padding: 12px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end; /* use flex-end em vez de 'end' */
+    gap: 8px; /* espaçamento entre título e descrição */
+    /* NÃO fixe height aqui — deixaremos o conteúdo controlar a altura */
+  }
+
+  .movie-title{
+    color: #f1f5f9;
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+
+  .hidden-content{
+    color: #f1f5f9;
+    font-size: 12px;
+    margin-top: 8px;
+
+    /* animação mais robusta usando max-height (evita animar height:auto) */
+    max-height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition: max-height .45s ease, opacity .35s ease;
+  }
+
+  .btn-default{
+    background-color: #ff3d3d;
+    padding: 6px 8px;
+    border-radius: 4px;
+    margin-top: 10px;
+    color: #fff;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+  }
+
+  &:hover {
+    cursor: pointer;
+
+    .movie-poster img{
+      opacity: 0.5;
+    }
+
+    /* abrir o conteúdo — max-height grande o suficiente para o texto real */
+    .hidden-content{
+      max-height: 300px; /* ajuste conforme o tamanho máximo esperado */
+      opacity: 1;
+    }
+  }
+}

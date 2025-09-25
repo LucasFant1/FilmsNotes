@@ -1,0 +1,21 @@
+.movie-section{
+    padding: 20px 20px 5px 48px;
+    color: #fff;
+}
+
+.movie-section {
+  margin: 40px 0;
+
+  h2 {
+    color: #fff;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding: 5px 5px 0px 8px;
+  }
+}
+
+.movie-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+}
